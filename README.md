@@ -433,7 +433,7 @@ This project is created for the PrimeTrade Backend Developer Internship assignme
 
 ---
 
-**Assignment completed by**: [Your Name]  
+**Assignment completed by**: Manoj  
 **Date**: February 2026  
 **Time Taken**: ~2 hours  
 **Technologies**: Node.js, Express, MongoDB, React, JWT, Tailwind CSS
