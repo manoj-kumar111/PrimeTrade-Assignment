@@ -427,12 +427,6 @@ The application is production-ready with:
 - Docker support ready (add Dockerfile)
 - CI/CD pipeline ready
 
-## 📧 Contact
-
-For questions or feedback about this assignment:
-- **Email**: [Your Email]
-- **GitHub**: [Your GitHub Profile]
-
 ## 📄 License
 
 This project is created for the PrimeTrade Backend Developer Internship assignment.
